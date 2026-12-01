@@ -19,7 +19,7 @@
     }
   ],
   "minDHIS2Version": "2.38",
-  "version": "100.0.1",
+  "version": "100.1.0",
   "description": "",
   "entryPoints": {
     "app": "index.html"
